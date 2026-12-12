@@ -20,7 +20,7 @@
 ### `$ whoami`
 
 ```text
-> B.Tech Biotechnology ........... MNNIT Allahabad
+> B.Tech Biotechnology .................. MNNIT Allahabad
 > B.S. Data Science and Application ..... IIT Madras
 ```
 
