@@ -21,8 +21,7 @@
 
 ```text
 > B.Tech Biotechnology ........... MNNIT Allahabad
-> B.S. Data Science and Apps ..... IIT Madras
-> Building at the intersection of  full-stack web  and  ML/AI
+> B.S. Data Science and Application ..... IIT Madras
 ```
 
 ---
@@ -39,7 +38,7 @@
 
 **`frontend/`**<br>
 ![HTML5](https://img.shields.io/badge/HTML5-000?style=flat-square&logo=html5&logoColor=33FF33&labelColor=000)
-![CSS3](https://img.shields.io/badge/CSS3-000?style=flat-square&logo=css3&logoColor=33FF33&labelColor=000)
+![CSS3](https://img.shields.io/badge/CSS3-000?style=flat-square&logo=css&logoColor=33FF33&labelColor=000)
 ![React](https://img.shields.io/badge/React-000?style=flat-square&logo=react&logoColor=33FF33&labelColor=000)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-000?style=flat-square&logo=tailwindcss&logoColor=33FF33&labelColor=000)
 
